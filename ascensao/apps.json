@@ -18,6 +18,16 @@
       },
       "versions": [
         {
+          "version": "0.1.170",
+          "buildVersion": "170",
+          "date": "2026-12-24T19:53:32Z",
+          "localizedDescription": "Versão de teste.",
+          "downloadURL": "https://github.com/WalliceCariasPerussio/WalliceCariasPerussio.github.io/releases/download/iphone-170/Ascensao.ipa",
+          "size": 164645610,
+          "sha256": "a07829617b2bcc6327677e84399b37b505331e6e753c5b269f4dd265a4d5a32d",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.1.168",
           "buildVersion": "168",
           "date": "2026-12-24T19:09:55Z",
