@@ -5,7 +5,7 @@
   "iconURL": "https://wallicecariasperussio.github.io/ascensao/icone.png",
   "apps": [
     {
-      "name": "Ascensão dos Esquecidos",
+      "name": "Ascensao dos Esquecidos",
       "bundleIdentifier": "com.oficinadamasmorra.ascensao",
       "developerName": "Oficina da Masmorra",
       "subtitle": "Desça à cripta e funda os poderes dos monstros.",
@@ -25,16 +25,6 @@
           "downloadURL": "https://github.com/WalliceCariasPerussio/WalliceCariasPerussio.github.io/releases/download/iphone-170/Ascensao.ipa",
           "size": 164645610,
           "sha256": "a07829617b2bcc6327677e84399b37b505331e6e753c5b269f4dd265a4d5a32d",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.1.168",
-          "buildVersion": "168",
-          "date": "2026-12-24T19:09:55Z",
-          "localizedDescription": "Versão de teste.",
-          "downloadURL": "https://github.com/WalliceCariasPerussio/WalliceCariasPerussio.github.io/releases/download/iphone-168/Ascensao.ipa",
-          "size": 177860364,
-          "sha256": "76a4217032ca4aed0363c73e2d95b989cfb3cc642e6e39e4ef7367df25b0fdce",
           "minOSVersion": "16.0"
         }
       ]
