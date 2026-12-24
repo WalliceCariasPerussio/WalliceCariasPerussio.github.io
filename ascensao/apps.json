@@ -1,0 +1,34 @@
+{
+  "name": "Oficina da Masmorra",
+  "identifier": "com.oficinadamasmorra.fonte",
+  "sourceURL": "https://wallicecariasperussio.github.io/ascensao/apps.json",
+  "iconURL": "https://wallicecariasperussio.github.io/ascensao/icone.png",
+  "apps": [
+    {
+      "name": "Ascensão dos Esquecidos",
+      "bundleIdentifier": "com.oficinadamasmorra.ascensao",
+      "developerName": "Oficina da Masmorra",
+      "subtitle": "Desça à cripta e funda os poderes dos monstros.",
+      "localizedDescription": "Desça à cripta, tome o poder dos monstros e funda os poderes que juntar.\n\nVersão de teste, em português.",
+      "iconURL": "https://wallicecariasperussio.github.io/ascensao/icone.png",
+      "tintColor": "#8A4B1F",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.168",
+          "buildVersion": "168",
+          "date": "2026-12-24T19:06:09Z",
+          "localizedDescription": "Versão de teste.",
+          "downloadURL": "https://github.com/WalliceCariasPerussio/WalliceCariasPerussio.github.io/releases/download/iphone-168/Ascensao.ipa",
+          "size": 177860364,
+          "sha256": "76a4217032ca4aed0363c73e2d95b989cfb3cc642e6e39e4ef7367df25b0fdce",
+          "minOSVersion": "16.0"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
