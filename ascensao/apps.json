@@ -1,5 +1,5 @@
 {
-  "name": "Oficina da Masmorra",
+  "name": "Quintal Jogos",
   "identifier": "com.oficinadamasmorra.fonte",
   "sourceURL": "https://wallicecariasperussio.github.io/ascensao/apps.json",
   "iconURL": "https://wallicecariasperussio.github.io/ascensao/icone.png",
@@ -7,7 +7,7 @@
     {
       "name": "Ascensao dos Esquecidos",
       "bundleIdentifier": "com.oficinadamasmorra.ascensao",
-      "developerName": "Oficina da Masmorra",
+      "developerName": "Quintal Jogos",
       "subtitle": "Desça à cripta e funda os poderes dos monstros.",
       "localizedDescription": "Desça à cripta, tome o poder dos monstros e funda os poderes que juntar.\n\nVersão de teste, em português.",
       "iconURL": "https://wallicecariasperussio.github.io/ascensao/icone.png",
